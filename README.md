@@ -1,6 +1,8 @@
 ## Schema.org · Independent study guide
 
-[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#schemaorg-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/schemaorg/) · [Publisher resource](https://schema.org/)
+[Explore Schema.org in WebVOWL](https://webvowl.thompsonaxiomata.com/#schemaorg-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#schemaorg-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/schemaorg/) · [Publisher resource](https://schema.org/)
+
+30.1 · 2026-09-15 · Schema.org sponsors. All HTTPS terms. Connections show domainIncludes and rangeIncludes suggestions, not formal constraints. [Publisher source](https://schema.org/version/30.1/schemaorg-all-https.ttl)
 
 Compare a product with its offer. Price and availability can change independently of the identity of the product.
 
