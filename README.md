@@ -1,3 +1,21 @@
+## Schema.org · Independent study guide
+
+[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#schemaorg-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/schemaorg/) · [Publisher resource](https://schema.org/)
+
+Compare a product with its offer. Price and availability can change independently of the identity of the product.
+
+```mermaid
+flowchart LR
+    A["Product"] -->|"has offer"| B["Offer"]
+    B -->|"offered by"| C["Seller"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [schemaorg/schemaorg](https://github.com/schemaorg/schemaorg) at [`4a5373f587`](https://github.com/schemaorg/schemaorg/commit/4a5373f5870bb0ec2a70398e963f25c5bb9a3c5d). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 # Welcome to Schema.org
 
 [![CI Tests Shield](https://github.com/schemaorg/schemaorg/actions/workflows/ci_tests.yml/badge.svg)](https://github.com/schemaorg/schemaorg/actions)
