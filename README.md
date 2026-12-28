@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [schemaorg/schemaorg](https://github.com/schemaorg/schemaorg) at [`4a5373f587`](https://github.com/schemaorg/schemaorg/commit/4a5373f5870bb0ec2a70398e963f25c5bb9a3c5d). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This personal fork follows [schemaorg/schemaorg](https://github.com/schemaorg/schemaorg) at [`c302e440e6`](https://github.com/schemaorg/schemaorg/commit/c302e440e62f159efed38987b74f716de77ec078). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
@@ -74,7 +74,7 @@ When we add terms, often into the "Pending" area, we strongly encourage feedback
 - While many Schema.org improvements have been proposed via Github's "[Pull request](https://help.github.com/articles/about-pull-requests/)" mechanism (see also our list of [PRs](https://github.com/schemaorg/schemaorg/pulls)), please do not undertake any substantial development work without agreeing it with the project team here first.
 - All Pull Requests should reference specific issues that they're fixes or solutions for. This lets the Schema.org community discuss problems and topics without it being tied too closely to a specific (and easily outdated) proposed fix.
 - Please note that some changes are much easier to make than others: the wording/phrasing in definitions is relatively easy to amend, whereas the exact spelling of a type or property ('Person', 'startDate' etc.) is much more disruptive to change.
-- There are many other projects developing schemas and ontologies for the Web, e.g. [Wikidata](http://wikidata.org/) or the vocabulary projects in the [Linked Data](https://lov.linkeddata.es/dataset/lov/) community. Many of these projects go into more expressive detail than is possible for a project like Schema.org. To keep Schema.org manageable, we have a strong bias towards designs that are grounded in large scale usage on the Web, in particular [usage](https://github.com/schemaorg/schemaorg/issues/652) by data-consuming applications since these in turn motivate data publishers. Other schema initiatives have different priorities and make different tradeoffs.
+- There are many other projects developing schemas and ontologies for the Web, e.g. [Wikidata](http://wikidata.org/) or the vocabulary projects in the [Linked Data](https://lov.linkeddata.es/) community. Many of these projects go into more expressive detail than is possible for a project like Schema.org. To keep Schema.org manageable, we have a strong bias towards designs that are grounded in large scale usage on the Web, in particular [usage](https://github.com/schemaorg/schemaorg/issues/652) by data-consuming applications since these in turn motivate data publishers. Other schema initiatives have different priorities and make different tradeoffs.
 
 See more on ["How we work"](https://schema.org/docs/howwework.html)
 
@@ -111,7 +111,7 @@ using separate files. When vocabulary is finally integrated into the main reposi
 data will be merged into Schema.org. However, examples will stay in separate files, as this
 works better with git's file comparison machinery.
 
-The data/releases/ hierarchy is reserved for release snapshots (see https://schema.org/version/).
+The data/releases/ hierarchy is reserved for release snapshots (see https://schema.org/docs/releases.html).
 
 The ext/\*/ hierarchy is reserved for extensions (see https://schema.org/docs/extension.html).
 
