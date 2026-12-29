@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 1166" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<!-- Thompson Axiomata LLC — Brent Alexander Thompson -->
+<title id="t">Schema.org architecture</title>
+<desc id="d">People and places: Person, Organization, Local business, Place; Offers and work: Creative work, Product, Service, Offer and other intangibles; Activity: Event, Action; Values: Structured value, Enumeration</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">Schema.org</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">Shared vocabulary for data on web pages</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">771 classes · 1,235 properties</text>
+<g transform="translate(1648.0 36)"><path fill="#008881" d="M32 5 2 56.96 32 39.64Z"/><path fill="#0c2946" d="M32 5 62 56.96 32 39.64Z"/><path fill="#23617a" d="M2 56.96 62 56.96 32 39.64Z"/></g>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">People and places</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">Who and where</text>
+<rect x="24" y="409.0" width="1710.0" height="152.0" rx="16" fill="#e6f0f4"/><rect x="24" y="409.0" width="6" height="152.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="443.0" font-size="18" fill="#23617a" font-weight="700">Offers and work</text>
+<text x="46.0" y="466.0" font-size="13" fill="#4c5d69" font-weight="400">What is made, sold and</text>
+<text x="46.0" y="484.0" font-size="13" fill="#4c5d69" font-weight="400">published</text>
+<rect x="24" y="667.0" width="1710.0" height="152.0" rx="16" fill="#e2f3f1"/><rect x="24" y="667.0" width="6" height="152.0" rx="3" fill="#008881"/>
+<text x="46.0" y="701.0" font-size="18" fill="#008881" font-weight="700">Activity</text>
+<text x="46.0" y="724.0" font-size="13" fill="#4c5d69" font-weight="400">What happens and what</text>
+<text x="46.0" y="742.0" font-size="13" fill="#4c5d69" font-weight="400">people do</text>
+<rect x="24" y="900.0" width="1710.0" height="152.0" rx="16" fill="#f8efe5"/><rect x="24" y="900.0" width="6" height="152.0" rx="3" fill="#9a5a1e"/>
+<text x="46.0" y="934.0" font-size="18" fill="#9a5a1e" font-weight="700">Values</text>
+<text x="46.0" y="957.0" font-size="13" fill="#4c5d69" font-weight="400">Structured building blocks</text>
+<path d="M1541.0 308.0L1541.0 359.5Q1541.0 368.5 1532.0 368.5L872.0 368.5Q863.0 368.5 863.0 359.5L863.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1175.0 541.0L1175.0 648.8Q1175.0 657.8 1166.0 657.8L836.0 657.8Q827.0 657.8 827.0 648.8L827.0 541.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1129.0 920.0L1129.0 868.5Q1129.0 859.5 1120.0 859.5L1001.0 859.5Q992.0 859.5 992.0 850.5L992.0 608.4Q992.0 599.4 983.0 599.4L836.0 599.4Q827.0 599.4 827.0 590.4L827.0 541.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M799.0 920.0L799.0 868.5Q799.0 859.5 808.0 859.5L983.0 859.5Q992.0 859.5 992.0 850.5L992.0 608.4Q992.0 599.4 983.0 599.4L836.0 599.4Q827.0 599.4 827.0 590.4L827.0 541.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M425.0 429.0L425.0 347.2Q425.0 338.2 425.0 329.2L425.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M425.0 429.0L425.0 347.2Q425.0 338.2 425.0 329.2L425.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M443.0 541.0L443.0 590.4Q443.0 599.4 452.0 599.4L782.0 599.4Q791.0 599.4 791.0 590.4L791.0 541.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M443.0 541.0L443.0 590.4Q443.0 599.4 452.0 599.4L782.0 599.4Q791.0 599.4 791.0 590.4L791.0 541.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M469.0 429.0L469.0 407.8Q469.0 398.8 478.0 398.8L746.0 398.8Q755.0 398.8 755.0 389.8L755.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M469.0 429.0L469.0 407.8Q469.0 398.8 478.0 398.8L746.0 398.8Q755.0 398.8 755.0 389.8L755.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M791.0 429.0L791.0 347.2Q791.0 338.2 791.0 329.2L791.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M791.0 429.0L791.0 347.2Q791.0 338.2 791.0 329.2L791.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M835.0 429.0L835.0 407.8Q835.0 398.8 844.0 398.8L1148.0 398.8Q1157.0 398.8 1157.0 389.8L1157.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M835.0 429.0L835.0 407.8Q835.0 398.8 844.0 398.8L1148.0 398.8Q1157.0 398.8 1157.0 389.8L1157.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1165.0 920.0L1165.0 898.8Q1165.0 889.8 1156.0 889.8L844.0 889.8Q835.0 889.8 835.0 898.8L835.0 920.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1165.0 920.0L1165.0 898.8Q1165.0 889.8 1156.0 889.8L844.0 889.8Q835.0 889.8 835.0 898.8L835.0 920.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1193.0 308.0L1193.0 329.2Q1193.0 338.2 1184.0 338.2L1001.0 338.2Q992.0 338.2 992.0 347.2L992.0 564.7Q992.0 570.2 997.5 570.2L997.5 570.2Q1003.0 570.2 1003.0 575.7L1003.0 820.2Q1003.0 829.2 1012.0 829.2L1192.0 829.2Q1201.0 829.2 1201.0 838.2L1201.0 920.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1193.0 308.0L1193.0 329.2Q1193.0 338.2 1184.0 338.2L1001.0 338.2Q992.0 338.2 992.0 347.2L992.0 564.7Q992.0 570.2 997.5 570.2L997.5 570.2Q1003.0 570.2 1003.0 575.7L1003.0 820.2Q1003.0 829.2 1012.0 829.2L1192.0 829.2Q1201.0 829.2 1201.0 838.2L1201.0 920.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M799.0 687.0L799.0 579.2Q799.0 570.2 790.0 570.2L635.0 570.2Q626.0 570.2 626.0 561.2L626.0 377.5Q626.0 368.5 617.0 368.5L470.0 368.5Q461.0 368.5 461.0 359.5L461.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M799.0 687.0L799.0 579.2Q799.0 570.2 790.0 570.2L635.0 570.2Q626.0 570.2 626.0 561.2L626.0 377.5Q626.0 368.5 617.0 368.5L470.0 368.5Q461.0 368.5 461.0 359.5L461.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M835.0 687.0L835.0 637.6Q835.0 628.6 826.0 628.6L646.0 628.6Q637.0 628.6 637.0 619.6L637.0 377.5Q637.0 368.5 646.0 368.5L818.0 368.5Q827.0 368.5 827.0 359.5L827.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M835.0 687.0L835.0 637.6Q835.0 628.6 826.0 628.6L646.0 628.6Q637.0 628.6 637.0 619.6L637.0 377.5Q637.0 368.5 646.0 368.5L818.0 368.5Q827.0 368.5 827.0 359.5L827.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1541.0 541.0L1541.0 561.2Q1541.0 570.2 1532.0 570.2L1336.0 570.2Q1327.0 570.2 1327.0 579.2L1327.0 820.2Q1327.0 829.2 1318.0 829.2L1246.0 829.2Q1237.0 829.2 1237.0 838.2L1237.0 920.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1541.0 541.0L1541.0 561.2Q1541.0 570.2 1532.0 570.2L1336.0 570.2Q1327.0 570.2 1327.0 579.2L1327.0 820.2Q1327.0 829.2 1318.0 829.2L1246.0 829.2Q1237.0 829.2 1237.0 838.2L1237.0 920.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="399.8" y="327.2" width="50.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="425.0" y="342.8" font-size="13" fill="#8a4315" text-anchor="middle">actor</text>
+<rect x="581.4" y="588.4" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="617.0" y="603.9" font-size="13" fill="#8a4315" text-anchor="middle">category</text>
+<rect x="586.8" y="387.8" width="50.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="612.0" y="403.2" font-size="13" fill="#8a4315" text-anchor="middle">actor</text>
+<rect x="755.4" y="327.2" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="791.0" y="342.8" font-size="13" fill="#8a4315" text-anchor="middle">provider</text>
+<rect x="950.0" y="387.8" width="91.9" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="996.0" y="403.2" font-size="13" fill="#8a4315" text-anchor="middle">area served</text>
+<rect x="940.2" y="878.8" width="119.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1000.0" y="894.2" font-size="13" fill="#8a4315" text-anchor="middle">value reference</text>
+<rect x="1053.5" y="327.2" width="78.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1092.5" y="342.8" font-size="13" fill="#8a4315" text-anchor="middle">occupancy</text>
+<rect x="673.5" y="559.2" width="78.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="712.5" y="574.7" font-size="13" fill="#8a4315" text-anchor="middle">recipient</text>
+<rect x="697.0" y="617.6" width="78.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="736.0" y="633.1" font-size="13" fill="#8a4315" text-anchor="middle">recipient</text>
+<rect x="1412.2" y="559.2" width="43.6" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1434.0" y="574.7" font-size="13" fill="#8a4315" text-anchor="middle">size</text>
+<rect x="325.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M325.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="337.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Person</text>
+<text x="549.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="337.0" y="250.0" font-size="13.5" fill="#19242d" >additional name</text>
+<text x="337.0" y="271.0" font-size="13.5" fill="#19242d" >affiliation</text>
+<text x="337.0" y="292.0" font-size="13.5" fill="#19242d" >alumniOf</text>
+<rect x="691.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M691.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="703.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Organization</text>
+<text x="915.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">34</text>
+<text x="703.0" y="250.0" font-size="13.5" fill="#19242d" >News Media Organization</text>
+<text x="703.0" y="271.0" font-size="13.5" fill="#19242d" >Performing Group</text>
+<text x="703.0" y="292.0" font-size="13.5" fill="#19242d" >Educational Organization</text>
+<rect x="1423.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1423.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1435.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Local business</text>
+<text x="1647.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">123</text>
+<text x="1435.0" y="250.0" font-size="13.5" fill="#19242d" >Lodging Business</text>
+<text x="1435.0" y="271.0" font-size="13.5" fill="#19242d" >Food Establishment</text>
+<text x="1435.0" y="292.0" font-size="13.5" fill="#19242d" >Store</text>
+<rect x="1057.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1057.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1069.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Place</text>
+<text x="1281.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">68</text>
+<text x="1069.0" y="250.0" font-size="13.5" fill="#19242d" >Accommodation</text>
+<text x="1069.0" y="271.0" font-size="13.5" fill="#19242d" >Administrative Area</text>
+<text x="1069.0" y="292.0" font-size="13.5" fill="#19242d" >Civic Structure</text>
+<rect x="325.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M325.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="337.0" y="452.0" font-size="15" fill="#fff" font-weight="700">Creative work</text>
+<text x="549.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">145</text>
+<text x="337.0" y="483.0" font-size="13.5" fill="#19242d" >Media Object</text>
+<text x="337.0" y="504.0" font-size="13.5" fill="#19242d" >Software Application</text>
+<text x="337.0" y="525.0" font-size="13.5" fill="#19242d" >Legislation</text>
+<rect x="1423.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1423.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1435.0" y="452.0" font-size="15" fill="#fff" font-weight="700">Product</text>
+<text x="1647.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">7</text>
+<text x="1435.0" y="483.0" font-size="13.5" fill="#19242d" >Vehicle</text>
+<text x="1435.0" y="504.0" font-size="13.5" fill="#19242d" >Product Model</text>
+<text x="1435.0" y="525.0" font-size="13.5" fill="#19242d" >Product Group</text>
+<rect x="1057.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1057.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1069.0" y="452.0" font-size="15" fill="#fff" font-weight="700">Service</text>
+<text x="1281.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">21</text>
+<text x="1069.0" y="483.0" font-size="13.5" fill="#19242d" >Broadcast Service</text>
+<text x="1069.0" y="504.0" font-size="13.5" fill="#19242d" >Financial Product</text>
+<text x="1069.0" y="525.0" font-size="13.5" fill="#19242d" >Government Service</text>
+<rect x="691.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M691.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="703.0" y="452.0" font-size="13" fill="#fff" font-weight="700">Offer and other intangibles</text>
+<text x="915.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">94</text>
+<text x="703.0" y="483.0" font-size="13.5" fill="#19242d" >Offer</text>
+<text x="703.0" y="504.0" font-size="13.5" fill="#19242d" >Demand</text>
+<text x="703.0" y="525.0" font-size="13.5" fill="#19242d" >Defined Term</text>
+<rect x="1057.0" y="687.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 697.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="710.0" font-size="15" fill="#fff" font-weight="700">Event</text>
+<text x="1281.0" y="710.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">34</text>
+<text x="1069.0" y="741.0" font-size="13.5" fill="#19242d" >Sports Event</text>
+<text x="1069.0" y="762.0" font-size="13.5" fill="#19242d" >Education Event</text>
+<text x="1069.0" y="783.0" font-size="13.5" fill="#19242d" >Course Instance</text>
+<rect x="691.0" y="687.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 697.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="710.0" font-size="15" fill="#fff" font-weight="700">Action</text>
+<text x="915.0" y="710.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">111</text>
+<text x="703.0" y="741.0" font-size="13.5" fill="#19242d" >Trade Action</text>
+<text x="703.0" y="762.0" font-size="13.5" fill="#19242d" >Interact Action</text>
+<text x="703.0" y="783.0" font-size="13.5" fill="#19242d" >Consume Action</text>
+<rect x="1057.0" y="920.0" width="236" height="112" rx="10" fill="#fff" stroke="#9a5a1e" stroke-width="1.4"/><path d="M1057.0 930.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#9a5a1e"/>
+<text x="1069.0" y="943.0" font-size="15" fill="#fff" font-weight="700">Structured value</text>
+<text x="1281.0" y="943.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">39</text>
+<text x="1069.0" y="974.0" font-size="13.5" fill="#19242d" >Quantitative Value</text>
+<text x="1069.0" y="995.0" font-size="13.5" fill="#19242d" >Monetary Amount</text>
+<text x="1069.0" y="1016.0" font-size="13.5" fill="#19242d" >Property Value</text>
+<rect x="691.0" y="920.0" width="236" height="112" rx="10" fill="#fff" stroke="#9a5a1e" stroke-width="1.4"/><path d="M691.0 930.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#9a5a1e"/>
+<text x="703.0" y="943.0" font-size="15" fill="#fff" font-weight="700">Enumeration</text>
+<text x="915.0" y="943.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">75</text>
+<text x="703.0" y="974.0" font-size="13.5" fill="#19242d" >Qualitative Value</text>
+<text x="703.0" y="995.0" font-size="13.5" fill="#19242d" >Measurement Method Enum</text>
+<text x="703.0" y="1016.0" font-size="13.5" fill="#19242d" >Delivery Method</text>
+<text x="46.0" y="1090.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 1086.0h44" stroke="#0c2946" stroke-width="2" marker-end="url(#s)"/>
+<text x="210.0" y="1090.0" font-size="13" fill="#4c5d69" >specializes</text>
+<path d="M298 1086.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="352.0" y="1090.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
+<text x="588.0" y="1090.0" font-size="13" fill="#4c5d69" >Numbers count classes. Names are the main classes or attributes inside.</text>
+<path d="M24 1110.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="1138.0" font-size="13" fill="#4c5d69" >Source: Schema.org, repository main branch</text>
+<text x="1712.0" y="1138.0" font-size="13" fill="#4c5d69" text-anchor="end">Figure by Brent Alexander Thompson · Thompson Axiomata LLC · thompsonaxiomata.com/atlas</text>
+</svg>
