@@ -2,6 +2,8 @@
 
 [![CI Tests Shield](https://github.com/schemaorg/schemaorg/actions/workflows/ci_tests.yml/badge.svg)](https://github.com/schemaorg/schemaorg/actions)
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 # Important Links and Official Channels
 
 - [The Schema.org Website (https://schema.org/)](https://schema.org/)
