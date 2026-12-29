@@ -8,6 +8,16 @@
 
 **[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
+<p align="center"><a href="https://thompson-axiomata.github.io/schemaorg/"><img src="https://raw.githubusercontent.com/thompson-axiomata/schemaorg/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Schema.org, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/schemaorg/) · 940 classes, 1,540 properties |
+| **Persistent IRI** | <https://schema.org/> (publisher namespace) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/schemaorg> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/schemaorg/> |
+| **License** | [CC BY-SA 3.0 (schemas)](https://schema.org/docs/terms.html) |
+
 Compare a product with its offer. Price and availability can change independently of the identity of the product.
 
 ```mermaid
