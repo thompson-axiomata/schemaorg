@@ -4,6 +4,16 @@
 
 30.1 · 2026-09-15 · Schema.org sponsors. All HTTPS terms. Connections show domainIncludes and rangeIncludes suggestions, not formal constraints. [Publisher source](https://schema.org/version/30.1/schemaorg-all-https.ttl)
 
+<p align="center"><a href="https://thompson-axiomata.github.io/schemaorg/"><img src="https://raw.githubusercontent.com/thompson-axiomata/schemaorg/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Schema.org, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/schemaorg/) · 940 classes, 1,540 properties |
+| **Persistent IRI** | <https://schema.org/> (publisher namespace) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/schemaorg> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/schemaorg/> |
+| **License** | [CC BY-SA 3.0 (schemas)](https://schema.org/docs/terms.html) |
+
 Compare a product with its offer. Price and availability can change independently of the identity of the product.
 
 ```mermaid
@@ -15,6 +25,8 @@ flowchart LR
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
 This Thompson Axiomata fork follows [schemaorg/schemaorg](https://github.com/schemaorg/schemaorg) at [`c302e440e6`](https://github.com/schemaorg/schemaorg/commit/c302e440e62f159efed38987b74f716de77ec078). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/schemaorg/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=schemaorg">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=schemaorg">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=schemaorg">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=schemaorg">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=schemaorg">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=schemaorg">Book a call</a></p>
 
 ---
 
