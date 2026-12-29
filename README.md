@@ -1,8 +1,12 @@
-## Schema.org · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Schema.org · Independent study guide
 
 [Explore Schema.org in WebVOWL](https://webvowl.thompsonaxiomata.com/#schemaorg-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#schemaorg-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/schemaorg/) · [Publisher resource](https://schema.org/)
 
 30.1 · 2026-09-15 · Schema.org sponsors. All HTTPS terms. Connections show domainIncludes and rangeIncludes suggestions, not formal constraints. [Publisher source](https://schema.org/version/30.1/schemaorg-all-https.ttl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Schema.org architecture: people and places, offers and work, activity, values"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/schemaorg/"><img src="https://raw.githubusercontent.com/thompson-axiomata/schemaorg/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Schema.org, 32 of its best-connected classes"></a></p>
 
@@ -24,9 +28,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This Thompson Axiomata fork follows [schemaorg/schemaorg](https://github.com/schemaorg/schemaorg) at [`c302e440e6`](https://github.com/schemaorg/schemaorg/commit/c302e440e62f159efed38987b74f716de77ec078). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
-
-<p><img src="https://raw.githubusercontent.com/thompson-axiomata/schemaorg/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=schemaorg">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=schemaorg">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=schemaorg">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=schemaorg">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=schemaorg">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=schemaorg">Book a call</a></p>
+This Thompson Axiomata fork follows [schemaorg/schemaorg](https://github.com/schemaorg/schemaorg) at [`c302e440e6`](https://github.com/schemaorg/schemaorg/commit/c302e440e62f159efed38987b74f716de77ec078). The diagram and links are independent additions by Brent Alexander Thompson, [Thompson Axiomata LLC](https://thompsonaxiomata.com/). [Explore the Atlas](https://thompsonaxiomata.com/atlas/).
 
 ---
 
