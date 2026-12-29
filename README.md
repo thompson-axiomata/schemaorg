@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [schemaorg/schemaorg](https://github.com/schemaorg/schemaorg) at [`c302e440e6`](https://github.com/schemaorg/schemaorg/commit/c302e440e62f159efed38987b74f716de77ec078). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [schemaorg/schemaorg](https://github.com/schemaorg/schemaorg) at [`c302e440e6`](https://github.com/schemaorg/schemaorg/commit/c302e440e62f159efed38987b74f716de77ec078). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
