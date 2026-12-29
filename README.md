@@ -1,8 +1,12 @@
-## Schema.org · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Schema.org · Independent study guide
 
 [Explore Schema.org in WebVOWL](https://webvowl.thompsonaxiomata.com/#schemaorg-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#schemaorg-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/schemaorg/) · [Publisher resource](https://schema.org/)
 
 30.1 · 2026-09-15 · Schema.org sponsors. All HTTPS terms. Connections show domainIncludes and rangeIncludes suggestions, not formal constraints. [Publisher source](https://schema.org/version/30.1/schemaorg-all-https.ttl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Schema.org architecture: people and places, offers and work, activity, values"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 Compare a product with its offer. Price and availability can change independently of the identity of the product.
 
@@ -14,7 +18,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This Thompson Axiomata fork follows [schemaorg/schemaorg](https://github.com/schemaorg/schemaorg) at [`c302e440e6`](https://github.com/schemaorg/schemaorg/commit/c302e440e62f159efed38987b74f716de77ec078). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [schemaorg/schemaorg](https://github.com/schemaorg/schemaorg) at [`c302e440e6`](https://github.com/schemaorg/schemaorg/commit/c302e440e62f159efed38987b74f716de77ec078). The diagram and links are independent additions by Brent Alexander Thompson, [Thompson Axiomata LLC](https://thompsonaxiomata.com/). [Explore the Atlas](https://thompsonaxiomata.com/atlas/).
 
 ---
 
